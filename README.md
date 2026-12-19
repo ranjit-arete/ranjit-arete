@@ -1,3 +1,5 @@
+![Ranjeet Kushwaha](Ethical_hacking.png)
+
 # Hi, I'm Ranjeet Kushwaha 👋
 
 🚀 **Full-Stack Developer & Python Automation** | Building **DGH Smart POS SaaS**  
